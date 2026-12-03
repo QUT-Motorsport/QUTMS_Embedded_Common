@@ -13,8 +13,8 @@
 
 /* Node IDs */ 
 typedef enum {
-    DTI_NODE_LEFT = 0x73,
-    DTI_NODE_RIGHT = 0x74,
+    DTI_NODE_LEFT = 73,  // decimal, 0x49 on the bus
+    DTI_NODE_RIGHT = 74, // decimal, 0x4A on the bus
     DTI_NODE_BOTH = 0xFF,
 } dti_node_t;
 

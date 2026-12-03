@@ -1,7 +1,7 @@
 """Writes vendor/dti_hv500.dbc. The real node ids live in the DTI CAN Tool, check them there first.
-Hex on purpose, Sevcons are 0x71/0x72 so the DTIs follow on. The tool wants decimal, so 115/116.
+Decimal like the tool shows, 73 left 74 right, so 0x49/0x4A on the bus. Not hex like the Sevcons.
 
-    python tools/gen_dti.py --left 0x73 --right 0x74
+    python tools/gen_dti.py --left 73 --right 74
 """
 import argparse
 import os
@@ -87,8 +87,8 @@ def node_msgs(side, node):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--left", type=lambda s: int(s, 0), default=0x73)
-    ap.add_argument("--right", type=lambda s: int(s, 0), default=0x74)
+    ap.add_argument("--left", type=lambda s: int(s, 0), default=73)
+    ap.add_argument("--right", type=lambda s: int(s, 0), default=74)
     a = ap.parse_args()
     for n in (a.left, a.right):
         if not 1 <= n <= 254:
@@ -97,7 +97,7 @@ def main():
     out = os.path.join(os.path.dirname(__file__), "..", "vendor", "dti_hv500.dbc")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     write(out, msgs, ["ECU", "DTI_L", "DTI_R"], db_name="dti_hv500")
-    print(f"wrote {os.path.normpath(out)}: {len(msgs)} messages, nodes L=0x{a.left:02X} R=0x{a.right:02X}")
+    print(f"wrote {os.path.normpath(out)}: {len(msgs)} messages, nodes L={a.left} R={a.right} (0x{a.left:02X}/0x{a.right:02X})")
 
 
 if __name__ == "__main__":
