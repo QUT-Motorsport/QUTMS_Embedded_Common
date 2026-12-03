@@ -345,97 +345,97 @@ BO_ 544 SBG_ECAN_MSG_AUTO_SLIP_CURV: 7 SBG
  SG_ SBG_ASLIP_CURVATURE_RADIUS : 32|16@1+ (0.01,0) [0|655.35] "m" C125
  SG_ SBG_ASLIP_AUTO_STATUS : 48|8@1+ (1,0) [0|255] "" C125
 
-BO_ 2147484988 DTI_L_SET_REL_CURRENT: 8 ECU
+BO_ 2147485043 DTI_L_SET_REL_CURRENT: 8 ECU
  SG_ DTI_L_CmdRelCurrent : 7|16@0- (0.1,0) [-100|100] "%" DTI_L,C125
 
-BO_ 2147484989 DTI_R_SET_REL_CURRENT: 8 ECU
+BO_ 2147485044 DTI_R_SET_REL_CURRENT: 8 ECU
  SG_ DTI_R_CmdRelCurrent : 7|16@0- (0.1,0) [-100|100] "%" DTI_R,C125
 
-BO_ 2147485244 DTI_L_SET_REL_BRAKE: 8 ECU
+BO_ 2147485299 DTI_L_SET_REL_BRAKE: 8 ECU
  SG_ DTI_L_CmdRelBrake : 7|16@0- (0.1,0) [0|100] "%" DTI_L
 
-BO_ 2147485245 DTI_R_SET_REL_BRAKE: 8 ECU
+BO_ 2147485300 DTI_R_SET_REL_BRAKE: 8 ECU
  SG_ DTI_R_CmdRelBrake : 7|16@0- (0.1,0) [0|100] "%" DTI_R
 
-BO_ 2147485756 DTI_L_SET_MAX_AC_CURRENT: 8 ECU
+BO_ 2147485811 DTI_L_SET_MAX_AC_CURRENT: 8 ECU
  SG_ DTI_L_CmdMaxAc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_L
 
-BO_ 2147485757 DTI_R_SET_MAX_AC_CURRENT: 8 ECU
+BO_ 2147485812 DTI_R_SET_MAX_AC_CURRENT: 8 ECU
  SG_ DTI_R_CmdMaxAc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_R
 
-BO_ 2147486012 DTI_L_SET_MAX_AC_BRAKE: 8 ECU
+BO_ 2147486067 DTI_L_SET_MAX_AC_BRAKE: 8 ECU
  SG_ DTI_L_CmdMaxAcBrake : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_L
 
-BO_ 2147486013 DTI_R_SET_MAX_AC_BRAKE: 8 ECU
+BO_ 2147486068 DTI_R_SET_MAX_AC_BRAKE: 8 ECU
  SG_ DTI_R_CmdMaxAcBrake : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_R
 
-BO_ 2147486268 DTI_L_SET_MAX_DC_CURRENT: 8 ECU
+BO_ 2147486323 DTI_L_SET_MAX_DC_CURRENT: 8 ECU
  SG_ DTI_L_CmdMaxDc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_L
 
-BO_ 2147486269 DTI_R_SET_MAX_DC_CURRENT: 8 ECU
+BO_ 2147486324 DTI_R_SET_MAX_DC_CURRENT: 8 ECU
  SG_ DTI_R_CmdMaxDc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_R
 
-BO_ 2147486524 DTI_L_SET_MAX_DC_BRAKE: 8 ECU
+BO_ 2147486579 DTI_L_SET_MAX_DC_BRAKE: 8 ECU
  SG_ DTI_L_CmdMaxDcBrake : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_L
 
-BO_ 2147486525 DTI_R_SET_MAX_DC_BRAKE: 8 ECU
+BO_ 2147486580 DTI_R_SET_MAX_DC_BRAKE: 8 ECU
  SG_ DTI_R_CmdMaxDcBrake : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" DTI_R
 
-BO_ 2147486780 DTI_L_DRIVE_ENABLE: 8 ECU
+BO_ 2147486835 DTI_L_DRIVE_ENABLE: 8 ECU
  SG_ DTI_L_CmdDriveEnable : 7|8@0+ (1,0) [0|255] "" DTI_L,C125
 
-BO_ 2147486781 DTI_R_DRIVE_ENABLE: 8 ECU
+BO_ 2147486836 DTI_R_DRIVE_ENABLE: 8 ECU
  SG_ DTI_R_CmdDriveEnable : 7|8@0+ (1,0) [0|255] "" DTI_R,C125
 
-BO_ 2147491644 DTI_L_CONTROL_MODE: 8 DTI_L
+BO_ 2147491699 DTI_L_CONTROL_MODE: 8 DTI_L
  SG_ DTI_L_ControlMode : 7|8@0+ (1,0) [0|255] "" ECU
  SG_ DTI_L_TargetIq : 15|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_L_MotorPosition : 31|16@0+ (0.1,0) [0|6553.5] "deg" ECU
  SG_ DTI_L_MotorStill : 47|8@0+ (1,0) [0|255] "" ECU
 
-BO_ 2147491645 DTI_R_CONTROL_MODE: 8 DTI_R
+BO_ 2147491700 DTI_R_CONTROL_MODE: 8 DTI_R
  SG_ DTI_R_ControlMode : 7|8@0+ (1,0) [0|255] "" ECU
  SG_ DTI_R_TargetIq : 15|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_R_MotorPosition : 31|16@0+ (0.1,0) [0|6553.5] "deg" ECU
  SG_ DTI_R_MotorStill : 47|8@0+ (1,0) [0|255] "" ECU
 
-BO_ 2147491900 DTI_L_ERPM_DUTY_VIN: 8 DTI_L
+BO_ 2147491955 DTI_L_ERPM_DUTY_VIN: 8 DTI_L
  SG_ DTI_L_Erpm : 7|32@0- (1,0) [-2147483648|2147483647] "rpm" ECU,C125
  SG_ DTI_L_Duty : 39|16@0- (0.1,0) [-3276.8|3276.7] "%" ECU,C125
  SG_ DTI_L_InputVoltage : 55|16@0- (1,0) [-32768|32767] "V" ECU,C125
 
-BO_ 2147491901 DTI_R_ERPM_DUTY_VIN: 8 DTI_R
+BO_ 2147491956 DTI_R_ERPM_DUTY_VIN: 8 DTI_R
  SG_ DTI_R_Erpm : 7|32@0- (1,0) [-2147483648|2147483647] "rpm" ECU,C125
  SG_ DTI_R_Duty : 39|16@0- (0.1,0) [-3276.8|3276.7] "%" ECU,C125
  SG_ DTI_R_InputVoltage : 55|16@0- (1,0) [-32768|32767] "V" ECU,C125
 
-BO_ 2147492156 DTI_L_CURRENTS: 8 DTI_L
+BO_ 2147492211 DTI_L_CURRENTS: 8 DTI_L
  SG_ DTI_L_AcCurrent : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU,C125
  SG_ DTI_L_DcCurrent : 23|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU,C125
 
-BO_ 2147492157 DTI_R_CURRENTS: 8 DTI_R
+BO_ 2147492212 DTI_R_CURRENTS: 8 DTI_R
  SG_ DTI_R_AcCurrent : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU,C125
  SG_ DTI_R_DcCurrent : 23|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU,C125
 
-BO_ 2147492412 DTI_L_TEMPS_FAULT: 8 DTI_L
+BO_ 2147492467 DTI_L_TEMPS_FAULT: 8 DTI_L
  SG_ DTI_L_CtrlTemp : 7|16@0- (0.1,0) [-3276.8|3276.7] "degC" ECU,C125
  SG_ DTI_L_MotorTemp : 23|16@0- (0.1,0) [-3276.8|3276.7] "degC" ECU,C125
  SG_ DTI_L_FaultCode : 39|8@0+ (1,0) [0|255] "" ECU,C125
 
-BO_ 2147492413 DTI_R_TEMPS_FAULT: 8 DTI_R
+BO_ 2147492468 DTI_R_TEMPS_FAULT: 8 DTI_R
  SG_ DTI_R_CtrlTemp : 7|16@0- (0.1,0) [-3276.8|3276.7] "degC" ECU,C125
  SG_ DTI_R_MotorTemp : 23|16@0- (0.1,0) [-3276.8|3276.7] "degC" ECU,C125
  SG_ DTI_R_FaultCode : 39|8@0+ (1,0) [0|255] "" ECU,C125
 
-BO_ 2147492668 DTI_L_ID_IQ: 8 DTI_L
+BO_ 2147492723 DTI_L_ID_IQ: 8 DTI_L
  SG_ DTI_L_Id : 7|32@0- (0.01,0) [-21474836.4800000004|21474836.4699999988] "A" ECU
  SG_ DTI_L_Iq : 39|32@0- (0.01,0) [-21474836.4800000004|21474836.4699999988] "A" ECU
 
-BO_ 2147492669 DTI_R_ID_IQ: 8 DTI_R
+BO_ 2147492724 DTI_R_ID_IQ: 8 DTI_R
  SG_ DTI_R_Id : 7|32@0- (0.01,0) [-21474836.4800000004|21474836.4699999988] "A" ECU
  SG_ DTI_R_Iq : 39|32@0- (0.01,0) [-21474836.4800000004|21474836.4699999988] "A" ECU
 
-BO_ 2147492924 DTI_L_IO_STATUS: 8 DTI_L
+BO_ 2147492979 DTI_L_IO_STATUS: 8 DTI_L
  SG_ DTI_L_Throttle : 7|8@0- (1,0) [-128|127] "%" ECU
  SG_ DTI_L_Brake : 15|8@0- (1,0) [-128|127] "%" ECU
  SG_ DTI_L_DigOut4 : 23|1@0+ (1,0) [0|1] "" ECU
@@ -460,7 +460,7 @@ BO_ 2147492924 DTI_L_IO_STATUS: 8 DTI_L
  SG_ DTI_L_LimRpmMin : 40|1@0+ (1,0) [0|1] "" ECU,C125
  SG_ DTI_L_CanMapVersion : 63|8@0+ (0.1,0) [0|25.5] "" ECU
 
-BO_ 2147492925 DTI_R_IO_STATUS: 8 DTI_R
+BO_ 2147492980 DTI_R_IO_STATUS: 8 DTI_R
  SG_ DTI_R_Throttle : 7|8@0- (1,0) [-128|127] "%" ECU
  SG_ DTI_R_Brake : 15|8@0- (1,0) [-128|127] "%" ECU
  SG_ DTI_R_DigOut4 : 23|1@0+ (1,0) [0|1] "" ECU
@@ -485,25 +485,25 @@ BO_ 2147492925 DTI_R_IO_STATUS: 8 DTI_R
  SG_ DTI_R_LimRpmMin : 40|1@0+ (1,0) [0|1] "" ECU,C125
  SG_ DTI_R_CanMapVersion : 63|8@0+ (0.1,0) [0|25.5] "" ECU
 
-BO_ 2147493180 DTI_L_AC_LIMITS: 8 DTI_L
+BO_ 2147493235 DTI_L_AC_LIMITS: 8 DTI_L
  SG_ DTI_L_MaxAc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_L_AvMaxAc : 23|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_L_MinAc : 39|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_L_AvMinAc : 55|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
 
-BO_ 2147493181 DTI_R_AC_LIMITS: 8 DTI_R
+BO_ 2147493236 DTI_R_AC_LIMITS: 8 DTI_R
  SG_ DTI_R_MaxAc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_R_AvMaxAc : 23|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_R_MinAc : 39|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_R_AvMinAc : 55|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
 
-BO_ 2147493436 DTI_L_DC_LIMITS: 8 DTI_L
+BO_ 2147493491 DTI_L_DC_LIMITS: 8 DTI_L
  SG_ DTI_L_MaxDc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_L_AvMaxDc : 23|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_L_MinDc : 39|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_L_AvMinDc : 55|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
 
-BO_ 2147493437 DTI_R_DC_LIMITS: 8 DTI_R
+BO_ 2147493492 DTI_R_DC_LIMITS: 8 DTI_R
  SG_ DTI_R_MaxDc : 7|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_R_AvMaxDc : 23|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
  SG_ DTI_R_MinDc : 39|16@0- (0.1,0) [-3276.8|3276.7] "A" ECU
@@ -3097,18 +3097,18 @@ BO_ 2569863026 Sevcon_2_HD5: 8 SEVCON_R
  SG_ Sevcon_2_Ls : 48|16@1+ (0.059604645,0) [0|3906.1904087643] "uH" LOGGER
 
 
-CM_ BO_ 2147485244 "Regen's off for comp so MoTeC doesn't bother with it";
-CM_ BO_ 2147485245 "Regen's off for comp so MoTeC doesn't bother with it";
-CM_ SG_ 2147486012 DTI_L_CmdMaxAcBrake "Negative only";
-CM_ SG_ 2147486013 DTI_R_CmdMaxAcBrake "Negative only";
-CM_ SG_ 2147486524 DTI_L_CmdMaxDcBrake "Negative only, the manual says % but it's A x10";
-CM_ SG_ 2147486525 DTI_R_CmdMaxDcBrake "Negative only, the manual says % but it's A x10";
-CM_ BO_ 2147491644 "Leave it off unless something actually needs it";
-CM_ BO_ 2147491645 "Leave it off unless something actually needs it";
-CM_ BO_ 2147491900 "Broadcast periods are whatever's set in the DTI CAN Tool, not us";
-CM_ SG_ 2147491900 DTI_L_Erpm "Electrical, divide by pole pairs for the motor";
-CM_ BO_ 2147491901 "Broadcast periods are whatever's set in the DTI CAN Tool, not us";
-CM_ SG_ 2147491901 DTI_R_Erpm "Electrical, divide by pole pairs for the motor";
+CM_ BO_ 2147485299 "Regen's off for comp so MoTeC doesn't bother with it";
+CM_ BO_ 2147485300 "Regen's off for comp so MoTeC doesn't bother with it";
+CM_ SG_ 2147486067 DTI_L_CmdMaxAcBrake "Negative only";
+CM_ SG_ 2147486068 DTI_R_CmdMaxAcBrake "Negative only";
+CM_ SG_ 2147486579 DTI_L_CmdMaxDcBrake "Negative only, the manual says % but it's A x10";
+CM_ SG_ 2147486580 DTI_R_CmdMaxDcBrake "Negative only, the manual says % but it's A x10";
+CM_ BO_ 2147491699 "Leave it off unless something actually needs it";
+CM_ BO_ 2147491700 "Leave it off unless something actually needs it";
+CM_ BO_ 2147491955 "Broadcast periods are whatever's set in the DTI CAN Tool, not us";
+CM_ SG_ 2147491955 DTI_L_Erpm "Electrical, divide by pole pairs for the motor";
+CM_ BO_ 2147491956 "Broadcast periods are whatever's set in the DTI CAN Tool, not us";
+CM_ SG_ 2147491956 DTI_R_Erpm "Electrical, divide by pole pairs for the motor";
 CM_ BO_ 2164260864 "Error priority so it beats everything else onto the bus";
 CM_ SG_ 2281963520 BMU_F_HbEcu "BMU can't hear our heartbeat";
 CM_ SG_ 2281963520 BMU_F_PrechargeTimeout "comp25 sets this on any trip with the contactors shut, not just a slow precharge";
@@ -3247,168 +3247,168 @@ BA_ "SendType" BO_ 521 "Event";
 BA_ "GenMsgCycleTime" BO_ 544 20;
 BA_ "RxTimeoutMs" BO_ 544 60;
 BA_ "MoTeC" BO_ 544 "Yes";
-BA_ "GenMsgCycleTime" BO_ 2147484988 10;
-BA_ "MoTeC" BO_ 2147484988 "Yes";
-BA_ "Variant" BO_ 2147484988 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147484988 1;
-BA_ "GenMsgCycleTime" BO_ 2147484989 10;
-BA_ "MoTeC" BO_ 2147484989 "Yes";
-BA_ "Variant" BO_ 2147484989 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147484989 1;
-BA_ "GenMsgCycleTime" BO_ 2147485244 10;
-BA_ "SendType" BO_ 2147485244 "Event";
-BA_ "Variant" BO_ 2147485244 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147485244 1;
-BA_ "GenMsgCycleTime" BO_ 2147485245 10;
-BA_ "SendType" BO_ 2147485245 "Event";
-BA_ "Variant" BO_ 2147485245 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147485245 1;
-BA_ "SendType" BO_ 2147485756 "Event";
-BA_ "Variant" BO_ 2147485756 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147485756 1;
-BA_ "SendType" BO_ 2147485757 "Event";
-BA_ "Variant" BO_ 2147485757 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147485757 1;
-BA_ "SendType" BO_ 2147486012 "Event";
-BA_ "Variant" BO_ 2147486012 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486012 1;
-BA_ "SendType" BO_ 2147486013 "Event";
-BA_ "Variant" BO_ 2147486013 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486013 1;
-BA_ "SendType" BO_ 2147486268 "Event";
-BA_ "Variant" BO_ 2147486268 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486268 1;
-BA_ "SendType" BO_ 2147486269 "Event";
-BA_ "Variant" BO_ 2147486269 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486269 1;
-BA_ "SendType" BO_ 2147486524 "Event";
-BA_ "Variant" BO_ 2147486524 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486524 1;
-BA_ "SendType" BO_ 2147486525 "Event";
-BA_ "Variant" BO_ 2147486525 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486525 1;
-BA_ "GenMsgCycleTime" BO_ 2147486780 100;
-BA_ "MoTeC" BO_ 2147486780 "Yes";
-BA_ "Variant" BO_ 2147486780 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486780 1;
-BA_ "GenMsgCycleTime" BO_ 2147486781 100;
-BA_ "MoTeC" BO_ 2147486781 "Yes";
-BA_ "Variant" BO_ 2147486781 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147486781 1;
-BA_ "SendType" BO_ 2147491644 "Event";
-BA_ "Variant" BO_ 2147491644 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147491644 1;
-BA_ "SendType" BO_ 2147491645 "Event";
-BA_ "Variant" BO_ 2147491645 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147491645 1;
-BA_ "GenMsgCycleTime" BO_ 2147491900 10;
-BA_ "RxTimeoutMs" BO_ 2147491900 500;
-BA_ "MoTeC" BO_ 2147491900 "Yes";
-BA_ "Variant" BO_ 2147491900 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147491900 1;
-BA_ "GenMsgCycleTime" BO_ 2147491901 10;
-BA_ "RxTimeoutMs" BO_ 2147491901 500;
-BA_ "MoTeC" BO_ 2147491901 "Yes";
-BA_ "Variant" BO_ 2147491901 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147491901 1;
-BA_ "GenMsgCycleTime" BO_ 2147492156 10;
-BA_ "RxTimeoutMs" BO_ 2147492156 500;
-BA_ "MoTeC" BO_ 2147492156 "Yes";
-BA_ "Variant" BO_ 2147492156 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492156 1;
-BA_ "GenMsgCycleTime" BO_ 2147492157 10;
-BA_ "RxTimeoutMs" BO_ 2147492157 500;
-BA_ "MoTeC" BO_ 2147492157 "Yes";
-BA_ "Variant" BO_ 2147492157 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492157 1;
-BA_ "GenMsgCycleTime" BO_ 2147492412 50;
-BA_ "RxTimeoutMs" BO_ 2147492412 500;
-BA_ "MoTeC" BO_ 2147492412 "Yes";
-BA_ "Variant" BO_ 2147492412 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492412 1;
-BA_ "GenMsgCycleTime" BO_ 2147492413 50;
-BA_ "RxTimeoutMs" BO_ 2147492413 500;
-BA_ "MoTeC" BO_ 2147492413 "Yes";
-BA_ "Variant" BO_ 2147492413 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492413 1;
-BA_ "GenMsgCycleTime" BO_ 2147492668 100;
-BA_ "RxTimeoutMs" BO_ 2147492668 500;
-BA_ "Variant" BO_ 2147492668 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492668 1;
-BA_ "GenMsgCycleTime" BO_ 2147492669 100;
-BA_ "RxTimeoutMs" BO_ 2147492669 500;
-BA_ "Variant" BO_ 2147492669 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492669 1;
-BA_ "GenMsgCycleTime" BO_ 2147492924 50;
-BA_ "RxTimeoutMs" BO_ 2147492924 500;
-BA_ "MoTeC" BO_ 2147492924 "Yes";
-BA_ "Variant" BO_ 2147492924 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492924 1;
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_Throttle "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_Brake "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigOut4 "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigOut3 "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigOut2 "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigOut1 "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigIn4 "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigIn3 "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigIn2 "No";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_DigIn1 "No";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimMotorTemp "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimMotorAccelTemp "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimInputVoltage "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimIgbtTemp "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimIgbtAccelTemp "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimDriveEnable "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimDcCurrent "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimCapTemp "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimPower "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimRpmMax "DTI_L_Limits";
-BA_ "MoTeCGroup" SG_ 2147492924 DTI_L_LimRpmMin "DTI_L_Limits";
-BA_ "MoTeCLog" SG_ 2147492924 DTI_L_CanMapVersion "No";
-BA_ "GenMsgCycleTime" BO_ 2147492925 50;
-BA_ "RxTimeoutMs" BO_ 2147492925 500;
-BA_ "MoTeC" BO_ 2147492925 "Yes";
-BA_ "Variant" BO_ 2147492925 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147492925 1;
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_Throttle "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_Brake "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigOut4 "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigOut3 "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigOut2 "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigOut1 "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigIn4 "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigIn3 "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigIn2 "No";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_DigIn1 "No";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimMotorTemp "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimMotorAccelTemp "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimInputVoltage "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimIgbtTemp "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimIgbtAccelTemp "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimDriveEnable "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimDcCurrent "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimCapTemp "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimPower "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimRpmMax "DTI_R_Limits";
-BA_ "MoTeCGroup" SG_ 2147492925 DTI_R_LimRpmMin "DTI_R_Limits";
-BA_ "MoTeCLog" SG_ 2147492925 DTI_R_CanMapVersion "No";
-BA_ "GenMsgCycleTime" BO_ 2147493180 100;
-BA_ "RxTimeoutMs" BO_ 2147493180 500;
-BA_ "Variant" BO_ 2147493180 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147493180 1;
-BA_ "GenMsgCycleTime" BO_ 2147493181 100;
-BA_ "RxTimeoutMs" BO_ 2147493181 500;
-BA_ "Variant" BO_ 2147493181 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147493181 1;
-BA_ "GenMsgCycleTime" BO_ 2147493436 100;
-BA_ "RxTimeoutMs" BO_ 2147493436 500;
-BA_ "Variant" BO_ 2147493436 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147493436 1;
-BA_ "GenMsgCycleTime" BO_ 2147493437 100;
-BA_ "RxTimeoutMs" BO_ 2147493437 500;
-BA_ "Variant" BO_ 2147493437 "inv_dti";
-BA_ "VFrameFormat" BO_ 2147493437 1;
+BA_ "GenMsgCycleTime" BO_ 2147485043 10;
+BA_ "MoTeC" BO_ 2147485043 "Yes";
+BA_ "Variant" BO_ 2147485043 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147485043 1;
+BA_ "GenMsgCycleTime" BO_ 2147485044 10;
+BA_ "MoTeC" BO_ 2147485044 "Yes";
+BA_ "Variant" BO_ 2147485044 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147485044 1;
+BA_ "GenMsgCycleTime" BO_ 2147485299 10;
+BA_ "SendType" BO_ 2147485299 "Event";
+BA_ "Variant" BO_ 2147485299 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147485299 1;
+BA_ "GenMsgCycleTime" BO_ 2147485300 10;
+BA_ "SendType" BO_ 2147485300 "Event";
+BA_ "Variant" BO_ 2147485300 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147485300 1;
+BA_ "SendType" BO_ 2147485811 "Event";
+BA_ "Variant" BO_ 2147485811 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147485811 1;
+BA_ "SendType" BO_ 2147485812 "Event";
+BA_ "Variant" BO_ 2147485812 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147485812 1;
+BA_ "SendType" BO_ 2147486067 "Event";
+BA_ "Variant" BO_ 2147486067 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486067 1;
+BA_ "SendType" BO_ 2147486068 "Event";
+BA_ "Variant" BO_ 2147486068 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486068 1;
+BA_ "SendType" BO_ 2147486323 "Event";
+BA_ "Variant" BO_ 2147486323 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486323 1;
+BA_ "SendType" BO_ 2147486324 "Event";
+BA_ "Variant" BO_ 2147486324 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486324 1;
+BA_ "SendType" BO_ 2147486579 "Event";
+BA_ "Variant" BO_ 2147486579 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486579 1;
+BA_ "SendType" BO_ 2147486580 "Event";
+BA_ "Variant" BO_ 2147486580 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486580 1;
+BA_ "GenMsgCycleTime" BO_ 2147486835 100;
+BA_ "MoTeC" BO_ 2147486835 "Yes";
+BA_ "Variant" BO_ 2147486835 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486835 1;
+BA_ "GenMsgCycleTime" BO_ 2147486836 100;
+BA_ "MoTeC" BO_ 2147486836 "Yes";
+BA_ "Variant" BO_ 2147486836 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147486836 1;
+BA_ "SendType" BO_ 2147491699 "Event";
+BA_ "Variant" BO_ 2147491699 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147491699 1;
+BA_ "SendType" BO_ 2147491700 "Event";
+BA_ "Variant" BO_ 2147491700 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147491700 1;
+BA_ "GenMsgCycleTime" BO_ 2147491955 10;
+BA_ "RxTimeoutMs" BO_ 2147491955 500;
+BA_ "MoTeC" BO_ 2147491955 "Yes";
+BA_ "Variant" BO_ 2147491955 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147491955 1;
+BA_ "GenMsgCycleTime" BO_ 2147491956 10;
+BA_ "RxTimeoutMs" BO_ 2147491956 500;
+BA_ "MoTeC" BO_ 2147491956 "Yes";
+BA_ "Variant" BO_ 2147491956 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147491956 1;
+BA_ "GenMsgCycleTime" BO_ 2147492211 10;
+BA_ "RxTimeoutMs" BO_ 2147492211 500;
+BA_ "MoTeC" BO_ 2147492211 "Yes";
+BA_ "Variant" BO_ 2147492211 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492211 1;
+BA_ "GenMsgCycleTime" BO_ 2147492212 10;
+BA_ "RxTimeoutMs" BO_ 2147492212 500;
+BA_ "MoTeC" BO_ 2147492212 "Yes";
+BA_ "Variant" BO_ 2147492212 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492212 1;
+BA_ "GenMsgCycleTime" BO_ 2147492467 50;
+BA_ "RxTimeoutMs" BO_ 2147492467 500;
+BA_ "MoTeC" BO_ 2147492467 "Yes";
+BA_ "Variant" BO_ 2147492467 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492467 1;
+BA_ "GenMsgCycleTime" BO_ 2147492468 50;
+BA_ "RxTimeoutMs" BO_ 2147492468 500;
+BA_ "MoTeC" BO_ 2147492468 "Yes";
+BA_ "Variant" BO_ 2147492468 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492468 1;
+BA_ "GenMsgCycleTime" BO_ 2147492723 100;
+BA_ "RxTimeoutMs" BO_ 2147492723 500;
+BA_ "Variant" BO_ 2147492723 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492723 1;
+BA_ "GenMsgCycleTime" BO_ 2147492724 100;
+BA_ "RxTimeoutMs" BO_ 2147492724 500;
+BA_ "Variant" BO_ 2147492724 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492724 1;
+BA_ "GenMsgCycleTime" BO_ 2147492979 50;
+BA_ "RxTimeoutMs" BO_ 2147492979 500;
+BA_ "MoTeC" BO_ 2147492979 "Yes";
+BA_ "Variant" BO_ 2147492979 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492979 1;
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_Throttle "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_Brake "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigOut4 "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigOut3 "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigOut2 "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigOut1 "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigIn4 "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigIn3 "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigIn2 "No";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_DigIn1 "No";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimMotorTemp "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimMotorAccelTemp "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimInputVoltage "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimIgbtTemp "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimIgbtAccelTemp "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimDriveEnable "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimDcCurrent "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimCapTemp "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimPower "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimRpmMax "DTI_L_Limits";
+BA_ "MoTeCGroup" SG_ 2147492979 DTI_L_LimRpmMin "DTI_L_Limits";
+BA_ "MoTeCLog" SG_ 2147492979 DTI_L_CanMapVersion "No";
+BA_ "GenMsgCycleTime" BO_ 2147492980 50;
+BA_ "RxTimeoutMs" BO_ 2147492980 500;
+BA_ "MoTeC" BO_ 2147492980 "Yes";
+BA_ "Variant" BO_ 2147492980 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147492980 1;
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_Throttle "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_Brake "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigOut4 "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigOut3 "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigOut2 "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigOut1 "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigIn4 "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigIn3 "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigIn2 "No";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_DigIn1 "No";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimMotorTemp "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimMotorAccelTemp "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimInputVoltage "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimIgbtTemp "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimIgbtAccelTemp "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimDriveEnable "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimDcCurrent "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimCapTemp "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimPower "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimRpmMax "DTI_R_Limits";
+BA_ "MoTeCGroup" SG_ 2147492980 DTI_R_LimRpmMin "DTI_R_Limits";
+BA_ "MoTeCLog" SG_ 2147492980 DTI_R_CanMapVersion "No";
+BA_ "GenMsgCycleTime" BO_ 2147493235 100;
+BA_ "RxTimeoutMs" BO_ 2147493235 500;
+BA_ "Variant" BO_ 2147493235 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147493235 1;
+BA_ "GenMsgCycleTime" BO_ 2147493236 100;
+BA_ "RxTimeoutMs" BO_ 2147493236 500;
+BA_ "Variant" BO_ 2147493236 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147493236 1;
+BA_ "GenMsgCycleTime" BO_ 2147493491 100;
+BA_ "RxTimeoutMs" BO_ 2147493491 500;
+BA_ "Variant" BO_ 2147493491 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147493491 1;
+BA_ "GenMsgCycleTime" BO_ 2147493492 100;
+BA_ "RxTimeoutMs" BO_ 2147493492 500;
+BA_ "Variant" BO_ 2147493492 "inv_dti";
+BA_ "VFrameFormat" BO_ 2147493492 1;
 BA_ "SendType" BO_ 2164260864 "Event";
 BA_ "Status" BO_ 2164260864 "Planned";
 BA_ "VFrameFormat" BO_ 2164260864 1;
@@ -5264,16 +5264,16 @@ BA_ "VFrameFormat" BO_ 2569863025 1;
 BA_ "SendType" BO_ 2569863026 "Event";
 BA_ "Variant" BO_ 2569863026 "inv_sevcon";
 BA_ "VFrameFormat" BO_ 2569863026 1;
-VAL_ 2147486780 DTI_L_CmdDriveEnable 0 "NOT_ALLOWED" 1 "ALLOWED" ;
-VAL_ 2147486781 DTI_R_CmdDriveEnable 0 "NOT_ALLOWED" 1 "ALLOWED" ;
-VAL_ 2147491644 DTI_L_ControlMode 0 "NOT_USED" 1 "SPEED" 2 "CURRENT" 3 "CURRENT_BRAKE" 4 "POSITION" 7 "NONE" ;
-VAL_ 2147491644 DTI_L_MotorStill 0 "ROTATING" 1 "STILL" ;
-VAL_ 2147491645 DTI_R_ControlMode 0 "NOT_USED" 1 "SPEED" 2 "CURRENT" 3 "CURRENT_BRAKE" 4 "POSITION" 7 "NONE" ;
-VAL_ 2147491645 DTI_R_MotorStill 0 "ROTATING" 1 "STILL" ;
-VAL_ 2147492412 DTI_L_FaultCode 0 "NO_FAULTS" 1 "OVERVOLTAGE" 2 "UNDERVOLTAGE" 3 "DRV" 4 "ABS_OVERCURRENT" 5 "CTLR_OVERTEMP" 6 "MOTOR_OVERTEMP" 7 "SENSOR_WIRE_FAULT" 8 "SENSOR_GENERAL_FAULT" 9 "CAN_COMMAND_ERROR" 10 "ANALOG_INPUT_ERROR" ;
-VAL_ 2147492413 DTI_R_FaultCode 0 "NO_FAULTS" 1 "OVERVOLTAGE" 2 "UNDERVOLTAGE" 3 "DRV" 4 "ABS_OVERCURRENT" 5 "CTLR_OVERTEMP" 6 "MOTOR_OVERTEMP" 7 "SENSOR_WIRE_FAULT" 8 "SENSOR_GENERAL_FAULT" 9 "CAN_COMMAND_ERROR" 10 "ANALOG_INPUT_ERROR" ;
-VAL_ 2147492924 DTI_L_DriveEnabled 0 "DISABLED" 1 "ENABLED" ;
-VAL_ 2147492925 DTI_R_DriveEnabled 0 "DISABLED" 1 "ENABLED" ;
+VAL_ 2147486835 DTI_L_CmdDriveEnable 0 "NOT_ALLOWED" 1 "ALLOWED" ;
+VAL_ 2147486836 DTI_R_CmdDriveEnable 0 "NOT_ALLOWED" 1 "ALLOWED" ;
+VAL_ 2147491699 DTI_L_ControlMode 0 "NOT_USED" 1 "SPEED" 2 "CURRENT" 3 "CURRENT_BRAKE" 4 "POSITION" 7 "NONE" ;
+VAL_ 2147491699 DTI_L_MotorStill 0 "ROTATING" 1 "STILL" ;
+VAL_ 2147491700 DTI_R_ControlMode 0 "NOT_USED" 1 "SPEED" 2 "CURRENT" 3 "CURRENT_BRAKE" 4 "POSITION" 7 "NONE" ;
+VAL_ 2147491700 DTI_R_MotorStill 0 "ROTATING" 1 "STILL" ;
+VAL_ 2147492467 DTI_L_FaultCode 0 "NO_FAULTS" 1 "OVERVOLTAGE" 2 "UNDERVOLTAGE" 3 "DRV" 4 "ABS_OVERCURRENT" 5 "CTLR_OVERTEMP" 6 "MOTOR_OVERTEMP" 7 "SENSOR_WIRE_FAULT" 8 "SENSOR_GENERAL_FAULT" 9 "CAN_COMMAND_ERROR" 10 "ANALOG_INPUT_ERROR" ;
+VAL_ 2147492468 DTI_R_FaultCode 0 "NO_FAULTS" 1 "OVERVOLTAGE" 2 "UNDERVOLTAGE" 3 "DRV" 4 "ABS_OVERCURRENT" 5 "CTLR_OVERTEMP" 6 "MOTOR_OVERTEMP" 7 "SENSOR_WIRE_FAULT" 8 "SENSOR_GENERAL_FAULT" 9 "CAN_COMMAND_ERROR" 10 "ANALOG_INPUT_ERROR" ;
+VAL_ 2147492979 DTI_L_DriveEnabled 0 "DISABLED" 1 "ENABLED" ;
+VAL_ 2147492980 DTI_R_DriveEnabled 0 "DISABLED" 1 "ENABLED" ;
 VAL_ 2281963520 BMU_State 0 "START" 1 "INIT_PERIPHERAL" 2 "INIT_CMU" 3 "CHECK_CMU_GPIO" 4 "CHECK_SENDYNE" 5 "CHECK_BOARD" 6 "READY" 7 "PRECHARGE" 8 "TS_ACTIVE" 13 "TRIG_SHDN" 15 "SHUTDOWN" 22 "CHRG_CHECK_BOARD" 23 "CHRG_READY" 24 "CHRG_PRECHARGE" 25 "CHRG_TS_ACTIVE" 26 "CHRG_FAIL" 255 "ERROR" ;
 VAL_ 2286157824 ECU_State 0 "BOOT" 1 "POWERUP" 20 "PREFLIGHT" 40 "PRECHARGE" 41 "ENERGISE" 42 "RTD" 60 "RUN_IN" 100 "DRIVING" 240 "FAULT" 250 "SHUTDOWN" ;
 VAL_ 2286157824 ECU_FaultCode 0 "NONE" 257 "BOARD_OUTPUT_INIT" 258 "BOARD_ADC" 259 "BOARD_EEPROM" 260 "BOARD_CAN" 512 "OUTPUT_CRITICAL" 768 "BMU_TIMEOUT" 769 "BMU_SHUTDOWN" 770 "BMU_PRECHARGE_TIMEOUT" 771 "BMU_HV_FAULT" 772 "BMU_TEMP_FAULT" 773 "BMU_ISOLATION" 774 "BMU_CONTACTOR" 775 "BMU_STATE_UNEXPECTED" 1024 "INV_FAULT" 1040 "INV_TIMEOUT" 1056 "INV_ENERGISE_TIMEOUT" 1057 "INV_ENABLE_FAIL" 1280 "PEDAL_APPS" 1281 "PEDAL_BSE" 1282 "PEDAL_BRAKE_APPS" 1283 "PEDAL_UNCALIBRATED" 1536 "SAFETY_SHDN_OPEN" 1537 "SAFETY_SHDN_TIMEOUT" 1538 "SAFETY_WATCHDOG" 2048 "COMM_CAN_A_BUSOFF" 2049 "COMM_CAN_B_BUSOFF" ;
